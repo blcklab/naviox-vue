@@ -1,0 +1,8 @@
+{
+  "description": "Execute a cancellable local command and inspect the real progress lifecycle.",
+  "viewport": {
+    "preset": "responsive",
+    "height": 690
+  },
+  "autoRun": true
+}

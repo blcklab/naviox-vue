@@ -1,0 +1,111 @@
+{
+  "title": "Naviox Vue Playground",
+  "description": "Command navigation, precision launcher, search and contextual actions.",
+  "defaultPlugin": "core",
+  "plugins": [
+    {
+      "id": "core",
+      "label": "Command Engine",
+      "adapter": "dom",
+      "asset": {
+        "provider": "jsdelivr-npm",
+        "package": "@blcklab/naviox",
+        "version": "0.1.0-alpha.7",
+        "path": "dist/index.js"
+      },
+      "examplesRoot": ".principia/playground/core/examples",
+      "examples": [
+        {
+          "id": "command-studio",
+          "label": "Command Studio",
+          "description": "A keyboard-driven BLCKLAB workspace powered by the actual Naviox core.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 850
+          }
+        },
+        {
+          "id": "async-provider",
+          "label": "Async Search Observatory",
+          "description": "Inspect query cancellation and delayed in-memory results without sending network requests.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 780
+          }
+        },
+        {
+          "id": "action-workflow",
+          "label": "Action Workflow",
+          "description": "Execute a cancellable local command and inspect the real progress lifecycle.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 690
+          }
+        }
+      ],
+      "defaultExample": "command-studio"
+    },
+    {
+      "id": "vue",
+      "label": "Vue Components (CDN compatibility)",
+      "adapter": "dom",
+      "asset": {
+        "provider": "jsdelivr-npm",
+        "package": "@blcklab/naviox-vue",
+        "version": "0.1.0-alpha.19",
+        "path": "+esm"
+      },
+      "examplesRoot": ".principia/playground/vue/examples",
+      "examples": [
+        {
+          "id": "palette",
+          "label": "Vue Command Palette",
+          "description": "Native Naviox Vue components. CDN loading may require the documented asset override.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 850
+          }
+        },
+        {
+          "id": "precision",
+          "label": "Precision Launcher",
+          "description": "Native Naviox Vue components. CDN loading may require the documented asset override.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 850
+          }
+        },
+        {
+          "id": "navigation",
+          "label": "Navigation & Autocomplete",
+          "description": "Native Naviox Vue components. CDN loading may require the documented asset override.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 850
+          }
+        }
+      ],
+      "imports": [
+        {
+          "id": "vue",
+          "asset": {
+            "provider": "jsdelivr-npm",
+            "package": "vue",
+            "version": "3.5.40",
+            "path": "+esm"
+          }
+        },
+        {
+          "id": "core",
+          "asset": {
+            "provider": "jsdelivr-npm",
+            "package": "@blcklab/naviox",
+            "version": "0.1.0-alpha.7",
+            "path": "dist/index.js"
+          }
+        }
+      ],
+      "defaultExample": "palette"
+    }
+  ]
+}

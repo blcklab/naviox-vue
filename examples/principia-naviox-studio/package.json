@@ -1,0 +1,17 @@
+{
+  "name": "principia-naviox-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "@blcklab/naviox-vue": "0.1.0-alpha.19",
+    "vue": "3.5.40"
+  },
+  "devDependencies": {
+    "vite": "7.0.0"
+  }
+}

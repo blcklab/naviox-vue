@@ -1,0 +1,16 @@
+{
+  "title": "Naviox Vue",
+  "description": "Command navigation, precision launcher, search and contextual actions.",
+  "project": {
+    "label": "blcklab/naviox-vue",
+    "url": "https://github.com/blcklab/naviox-vue"
+  },
+  "ref": "master",
+  "content": {
+    "root": "."
+  },
+  "entry": "README.md",
+  "playground": {
+    "manifest": ".principia/playground.json"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "description": "Native Naviox Vue components. CDN loading may require the documented asset override.",
+  "viewport": {
+    "preset": "responsive",
+    "height": 850
+  },
+  "autoRun": true
+}

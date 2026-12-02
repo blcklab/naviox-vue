@@ -1,0 +1,8 @@
+{
+  "description": "A keyboard-driven BLCKLAB workspace powered by the actual Naviox core.",
+  "viewport": {
+    "preset": "responsive",
+    "height": 850
+  },
+  "autoRun": true
+}

@@ -1,0 +1,18 @@
+<main class="lab">
+  <header>
+    <div class="kicker">BLCKLAB / NAVIOX VUE / 0.1.0-alpha.19</div>
+    <h1>Command Studio</h1>
+    <p>A keyboard-driven BLCKLAB workspace powered by the actual Naviox core.</p>
+  </header>
+  <div class="command">
+    <div class="command-search"><span>⌕</span><input id="naviox-vue-query" type="text" placeholder="Search software, commands or settings…" aria-label="Search commands" /><button id="naviox-vue-back">Back</button></div>
+    <div class="command-layout">
+      <section id="naviox-vue-results" class="command-list" aria-label="Command results"></section>
+      <aside class="preview"><div class="kicker">ACTIVE COMMAND</div><div class="preview-symbol" id="naviox-vue-symbol">Nx</div><h2 id="naviox-vue-title">Naviox</h2><p id="naviox-vue-description">Choose a result to inspect it.</p><div class="controls"><button id="naviox-vue-activate" class="primary">Activate</button><button id="naviox-vue-favorite">Favorite</button></div></aside>
+    </div>
+    <div class="command-footer"><span id="naviox-vue-count">0 matches</span><span>↑ ↓ Navigate · Enter Activate · Esc Back</span></div>
+  </div>
+  <div class="metrics"><div class="metric"><small>Page</small><strong id="naviox-vue-page">Root</strong></div><div class="metric"><small>Execution</small><strong id="naviox-vue-execution">Idle</strong></div><div class="metric"><small>Favorites</small><strong id="naviox-vue-favorites">0</strong></div></div>
+  <p id="naviox-vue-status" class="status" aria-live="polite"></p>
+  <footer>Naviox Vue · Public API · Local demonstration</footer>
+</main>

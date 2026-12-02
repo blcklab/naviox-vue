@@ -1,0 +1,13 @@
+<main class="lab">
+  <header>
+    <div class="kicker">BLCKLAB / NAVIOX VUE / 0.1.0-alpha.19</div>
+    <h1>Async Search Observatory</h1>
+    <p>Inspect query cancellation and delayed in-memory results without sending network requests.</p>
+  </header>
+  <div class="controls"><label>Search catalog<input id="naviox-vue-query" type="text" value="" placeholder="Try lunar or shader" /></label><label>Delay (ms)<input id="naviox-vue-delay" type="range" min="50" max="1200" value="450" /></label><button id="naviox-vue-refresh">Refresh provider</button></div>
+  <div class="metrics"><div class="metric"><small>Provider</small><strong id="naviox-vue-provider">Idle</strong></div><div class="metric"><small>Matches</small><strong id="naviox-vue-count">0</strong></div><div class="metric"><small>Aborted requests</small><strong id="naviox-vue-aborted">0</strong></div></div>
+  <section class="panel"><h2>Search results</h2><div id="naviox-vue-results" class="command-list"></div></section>
+  <details><summary>Actual provider state</summary><pre id="naviox-vue-snapshot"></pre></details>
+  <p id="naviox-vue-status" class="status" aria-live="polite"></p>
+  <footer>Naviox Vue · Public API · Local demonstration</footer>
+</main>
